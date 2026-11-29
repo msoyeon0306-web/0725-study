@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "호밀집 빵 예약 흐름",
+    "locale": "ko",
+    "quality_profile": "showcase",
+    "output": ".archify/workflow-bread-reservation-20261129-071816/bread-reservation.html",
+    "legend": {
+      "entries": {
+        "frontend": { "label": "손님이 하는 일" },
+        "backend": { "label": "매장이 하는 일" },
+        "security": { "label": "마감 확인" },
+        "messagebus": { "label": "굽기" }
+      }
+    }
+  },
+  "lanes": [
+    { "id": "customer", "label": "손님" },
+    { "id": "shop", "label": "호밀집 계산대" },
+    { "id": "late", "label": "마감 지난 주문", "variant": "exception" },
+    { "id": "kitchen", "label": "굽는 곳" }
+  ],
+  "phases": [
+    { "id": "order", "label": "전날: 주문", "fromCol": 0, "toCol": 1 },
+    { "id": "confirm", "label": "전날 18시: 확인", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "morning", "label": "당일 아침: 굽고 찾기", "fromCol": 4, "toCol": 5, "variant": "dashed" }
+  ],
+  "mainPath": ["menu", "mail", "deadline", "confirmed", "bake", "pickup"],
+  "nodes": [
+    { "id": "menu", "lane": "customer", "col": 0, "type": "frontend", "icon": "person", "label": "예약 빵 고르기", "sublabel": "통호밀빵 1kg 등 4가지" },
+    { "id": "mail", "lane": "customer", "col": 1, "type": "frontend", "label": "메일로 예약", "sublabel": "빵 이름, 수량, 찾는 날" },
+    { "id": "deadline", "lane": "shop", "col": 2, "type": "security", "icon": "clock", "label": "마감 확인", "sublabel": "전날 18시 전인가?" },
+    { "id": "confirmed", "lane": "shop", "col": 3, "type": "backend", "icon": "success", "label": "예약 확정", "sublabel": "답장 메일 발송" },
+    { "id": "nextday", "lane": "late", "col": 3, "type": "security", "icon": "calendar", "label": "다음 날로 안내", "sublabel": "다른 날짜 제안" },
+    { "id": "bake", "lane": "kitchen", "col": 4, "type": "messagebus", "label": "반죽 굽기", "sublabel": "36시간 발효 후 8시 전 완성" },
+    { "id": "pickup", "lane": "customer", "col": 5, "type": "frontend", "icon": "flag", "label": "계산대에서 받기", "sublabel": "이름 말하면 바로" }
+  ],
+  "edges": [
+    { "id": "pick-to-mail", "from": "menu", "to": "mail" },
+    { "id": "mail-to-check", "from": "mail", "to": "deadline", "label": "주문 메일", "variant": "emphasis" },
+    { "id": "on-time", "from": "deadline", "to": "confirmed", "label": "18시 전", "variant": "emphasis" },
+    { "id": "too-late", "from": "deadline", "to": "nextday", "label": "18시 지남", "variant": "security", "role": "error" },
+    { "id": "to-oven", "from": "confirmed", "to": "bake", "label": "굽기 목록에 추가" },
+    { "id": "ready", "from": "bake", "to": "pickup", "label": "아침 8시부터", "variant": "emphasis" },
+    { "id": "retry", "from": "nextday", "to": "mail", "label": "날짜 바꿔 다시", "variant": "dashed", "role": "return" }
+  ]
+}

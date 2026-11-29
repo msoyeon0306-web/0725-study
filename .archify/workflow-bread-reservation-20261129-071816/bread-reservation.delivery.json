@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "a650ffc7-8d9a-4af1-a91a-cd20a6dee969",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "/home/user/0725-study/.archify/workflow-bread-reservation-20261129-071816/candidate.json",
+  "output": "/home/user/0725-study/.archify/workflow-bread-reservation-20261129-071816/bread-reservation.html",
+  "specification": {
+    "sha256": "31d15572ab22445adc8e7af3f8a64ab3703e9b96a1051ad262ff5afdb622acc9",
+    "bytes": 3024
+  },
+  "artifact": {
+    "sha256": "f6968ae49c009953585d7fa3a06970126a5a840101f529ce20e6b550d17fd48d",
+    "bytes": 944369
+  }
+}

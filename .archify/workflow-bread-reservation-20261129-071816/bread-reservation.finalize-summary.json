@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/user/0725-study/.archify/workflow-bread-reservation-20261129-071816/candidate.json",
+    "sha256": "31d15572ab22445adc8e7af3f8a64ab3703e9b96a1051ad262ff5afdb622acc9",
+    "bytes": 3024
+  },
+  "artifact": {
+    "path": "/home/user/0725-study/.archify/workflow-bread-reservation-20261129-071816/bread-reservation.html",
+    "sha256": "f6968ae49c009953585d7fa3a06970126a5a840101f529ce20e6b550d17fd48d",
+    "bytes": 944369
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/user/0725-study/.archify/workflow-bread-reservation-20261129-071816/bread-reservation.finalize.json",
+    "summaryReceipt": "/home/user/0725-study/.archify/workflow-bread-reservation-20261129-071816/bread-reservation.finalize-summary.json",
+    "browserCheckReceipt": "/home/user/0725-study/.archify/workflow-bread-reservation-20261129-071816/bread-reservation.browser-check.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2963,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}
