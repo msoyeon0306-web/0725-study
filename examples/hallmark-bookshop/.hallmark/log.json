@@ -1,0 +1,26 @@
+[
+ {
+  "shape": "Long Document",
+  "theme": "loom",
+  "axes": "light/roman-serif/cool",
+  "hero": "Ledge",
+  "nav": "edge bar",
+  "footer": "index columns",
+  "imagery": "none",
+  "photos": [],
+  "entry": "none",
+  "sections": [
+   "hero",
+   "sheet",
+   "signup band",
+   "questions",
+   "place",
+   "footer"
+  ],
+  "signature": "the talk sheet as ruled rows with open slots",
+  "waived": [],
+  "prompt": "Yeonnam-dong bookshop book talk sign-up",
+  "date": "2026-11-29",
+  "mode": "build"
+ }
+]

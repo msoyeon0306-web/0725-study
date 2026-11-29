@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>느린책방: 연남동 동네 서점의 이번 달 북토크</title>
+<meta name="description" content="서울 마포구 연남동의 독립서점 느린책방. 이번 달 북토크 자리를 이 페이지에서 신청할 수 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="nav">
+  <div class="container">
+    <a class="wordmark" href="#main">느린책방</a>
+    <nav class="nav__links" aria-label="주 메뉴">
+      <a href="#talk">이번 달 북토크</a>
+      <a href="#visit">오시는 길</a>
+      <a class="btn" href="#signup">북토크 신청하기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero container" aria-labelledby="hero-h">
+    <div class="hero__grid">
+      <h1 id="hero-h">이번 달 북토크, 연남동 느린책방에서</h1>
+      <div class="hero__side">
+        <p class="lead">책 한 권을 같이 읽고, 서가 사이에서 이야기하는 저녁입니다.</p>
+        <a class="btn" href="#signup">북토크 신청하기</a>
+        <p class="hero__place">서울 마포구 연남동</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" id="talk" aria-labelledby="talk-h">
+    <div class="section__head">
+      <h2 id="talk-h">이번 달의 한 권</h2>
+      <p>정해지는 대로 이 자리에 적습니다. 신청하신 분께는 메일로 먼저 알려 드려요.</p>
+    </div>
+    <dl class="sheet">
+      <div><dt>읽는 책</dt><dd><span class="fill" data-fill="book">책 제목 발표 예정</span></dd></div>
+      <div><dt>날짜와 시간</dt><dd><span class="fill" data-fill="date">날짜 발표 예정</span></dd></div>
+      <div><dt>장소</dt><dd>느린책방 서가 안쪽</dd></div>
+      <div><dt>신청</dt><dd>이 페이지 아래 양식으로</dd></div>
+    </dl>
+  </section>
+
+  <section class="section band--indigo" id="signup" aria-labelledby="signup-h">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="signup-h">북토크 신청</h2>
+        <p>이름과 메일을 남기면 날짜와 책이 정해지는 날 바로 알려 드립니다.</p>
+      </div>
+      <form class="signup" data-endpoint="" novalidate>
+        <div class="field">
+          <label for="name">이름</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">메일 주소</label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+        </div>
+        <button class="btn" type="submit">북토크 신청하기</button>
+        <p class="signup__help" id="signup-help" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section container" id="questions" aria-labelledby="q-h">
+    <div class="section__head">
+      <h2 id="q-h">신청 전에 묻는 것</h2>
+    </div>
+    <ul class="rows">
+      <li><h3>신청하면 어떻게 되나요?</h3><p>적어 주신 메일로 날짜, 책, 자리 안내를 보내 드립니다.</p></li>
+      <li><h3>책을 미리 읽고 가야 하나요?</h3><p>읽고 오시면 이야기가 더 깊어집니다. 다 못 읽어도 괜찮아요.</p></li>
+      <li><h3>신청을 취소하고 싶어요.</h3><p>안내 메일에 답장으로 알려 주시면 자리를 다음 분께 넘깁니다.</p></li>
+    </ul>
+  </section>
+
+  <section class="section container" id="visit" aria-labelledby="visit-h">
+    <h2 id="visit-h" class="visually-hidden">오시는 길</h2>
+    <div class="place">
+      <p class="place__name">연남동,<br>서울 마포구</p>
+      <div class="place__side">
+        <p>정확한 주소와 여는 시간은 신청 안내 메일에 함께 적어 보냅니다.</p>
+        <a class="link" href="https://www.openstreetmap.org/search?query=%EC%97%B0%EB%82%A8%EB%8F%99%20%EB%A7%88%ED%8F%AC%EA%B5%AC">연남동 지도 보기</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__cols">
+      <div><p class="wordmark">느린책방</p></div>
+      <div><h2>북토크</h2><ul><li><a href="#talk">이번 달의 한 권</a></li><li><a href="#signup">신청</a></li></ul></div>
+      <div><h2>서점</h2><ul><li><a href="#questions">묻는 것</a></li><li><a href="#visit">오시는 길</a></li></ul></div>
+      <div><h2>연락</h2><ul><li><a href="mailto:hello@neurin-books.example">메일 보내기</a></li></ul></div>
+    </div>
+    <p class="footer__legal">&copy; 2026 느린책방</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('form[data-endpoint]').forEach((form) => {
+  const inputs = [...form.querySelectorAll('input')], help = form.querySelector('[aria-live]');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const bad = inputs.find((i) => !i.checkValidity());
+    inputs.forEach((i) => i.toggleAttribute('aria-invalid', !i.checkValidity()));
+    if (bad) { bad.setAttribute('aria-describedby', help.id); help.textContent = bad.type === 'email' ? '메일 주소가 덜 적혔어요. name@example.com 처럼 적어 주세요.' : '이름을 적어 주세요.'; bad.focus(); return; }
+    if (!form.dataset.endpoint) { help.textContent = '아직 보내지 않았습니다: 이 양식은 아직 연결되지 않았어요.'; return; }
+    fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
+      .then((r) => { help.textContent = r.ok ? '신청됐습니다. 안내는 ' + inputs[1].value.trim() + ' 으로 갑니다.' : '전송이 되지 않았어요. 잠시 뒤 다시 해 주세요.'; })
+      .catch(() => { help.textContent = '전송이 되지 않았어요. 잠시 뒤 다시 해 주세요.'; });
+  });
+});
+</script>
+</body>
+</html>
