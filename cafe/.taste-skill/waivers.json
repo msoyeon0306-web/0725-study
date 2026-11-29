@@ -1,0 +1,4 @@
+[
+ {"check":"hero-lines","target":"section.hero h1","reason":"the h1 is final at 11 characters and fits one line; the check pads it to the hero's 48-character maximum"},
+ {"check":"scroll-reveal","target":"closing__cta.close--word > div.section-head--split > a.btn","reason":"a 0.1 s colour step from the kit's own button layer (unmodified bakery markup); no fade, rise or unmask, the button is visible at rest"}
+]

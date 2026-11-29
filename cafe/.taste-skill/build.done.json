@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "place",
+ "category": "카페와 로스터리",
+ "primary": "원두 주문하기",
+ "rounds": 3,
+ "start": "2026-11-29T07:36:55.344Z",
+ "by": "gate.mjs --start"
+}

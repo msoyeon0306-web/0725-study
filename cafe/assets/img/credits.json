@@ -1,0 +1,31 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-m28989985-2400.webp",
+   "files": [
+    "photo-m28989985-1200.webp",
+    "photo-m28989985-2400.webp"
+   ],
+   "id": "m28989985",
+   "alt": "A hand holding a small white cup under a bottomless portafilter as espresso runs, pressure gauge and steel machine behind",
+   "by": "Takeaway",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Double_ristretto_naked_portafilter.jpg"
+  },
+  {
+   "file": "photo-m187311853-2400.webp",
+   "files": [
+    "photo-m187311853-1200.webp",
+    "photo-m187311853-2400.webp"
+   ],
+   "id": "m187311853",
+   "alt": "A barista's hands tamping ground coffee in a portafilter beside an espresso machine",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Barista_prepares_espresso_at_coffee_shop.jpg"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "palettes": [
+  "rose-grey-green"
+ ],
+ "types": [
+  "outfit"
+ ],
+ "dealt": [
+  "outfit",
+  "garamond",
+  "rethink"
+ ],
+ "moments": [
+  {
+   "id": "picture-develops",
+   "at": "2026-11-29T07:36:59.375Z",
+   "seed": "ba8d5a35"
+  }
+ ]
+}

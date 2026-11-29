@@ -1,0 +1,41 @@
+{
+ "photos": [
+  {
+   "trade": "cafe",
+   "draft": true,
+   "lead": "m61713028",
+   "ids": [
+    "m61713028",
+    "m189498721",
+    "m28989985",
+    "c141",
+    "m187311853",
+    "m61713103",
+    "m147143894",
+    "m147143943",
+    "m62054123",
+    "m147143898",
+    "m201752739",
+    "m61714648"
+   ],
+   "sections": [
+    "hero",
+    "bar",
+    "bar",
+    "coffee",
+    "coffee",
+    "beans",
+    "beans",
+    "roastery",
+    "roastery",
+    "cup",
+    "cup",
+    "hands"
+   ],
+   "seed": "ow71fx",
+   "at": "2026-11-29T07:36:59.325Z"
+  }
+ ],
+ "palettes": [],
+ "types": []
+}
