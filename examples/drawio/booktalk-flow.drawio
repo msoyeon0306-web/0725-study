@@ -1,0 +1,48 @@
+<mxfile host="localhost">
+  <diagram id="a6qhm77q-64xm" name="Page-1">
+    <mxGraphModel dx="1026" dy="722" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lane1" parent="1" style="swimlane;horizontal=0;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;" value="손님" vertex="1">
+          <mxGeometry height="140" width="900" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a" parent="lane1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="신청 양식 작성&lt;br&gt;(이름, 메일)" vertex="1">
+          <mxGeometry height="60" width="140" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="d" parent="lane1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="대기 명단 안내" vertex="1">
+          <mxGeometry height="60" width="140" x="255" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e" parent="lane1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="북토크 참석" vertex="1">
+          <mxGeometry height="60" width="140" x="700" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" parent="1" style="swimlane;horizontal=0;startSize=30;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;" value="느린책방" vertex="1">
+          <mxGeometry height="160" width="900" x="40" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="b" parent="lane2" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="자리 남았나?" vertex="1">
+          <mxGeometry height="90" width="130" x="260" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="lane2" style="rounded=1;whiteSpace=wrap;html=1;" value="확정 메일 발송&lt;br&gt;(날짜, 책, 주소)" vertex="1">
+          <mxGeometry height="60" width="150" x="460" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="a" style="html=1;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.83333;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="b">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="130" />
+              <mxPoint x="270" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="b" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="c" value="예">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="b" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;" target="d" value="아니오">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="c" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="e" value="당일">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
