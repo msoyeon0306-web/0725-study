@@ -1,0 +1,17 @@
+[
+ {
+  "check": "hero-lines",
+  "target": "section.hero h1",
+  "reason": "The h1 is final at 11 Hangul characters and sets on one line; the check fills it to 48 Latin characters."
+ },
+ {
+  "check": "copy-headline",
+  "target": "h1#hero-h",
+  "reason": "The page is Korean: 빵집 is the category noun (bakery); the check matches only the English category words."
+ },
+ {
+  "check": "scroll-reveal",
+  "target": "div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary",
+  "reason": "Only the kit's phone action bar observes this button (system.js twins); the page adds no reveal and the button rests visible."
+ }
+]

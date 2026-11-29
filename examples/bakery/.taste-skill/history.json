@@ -1,0 +1,45 @@
+{
+ "palettes": [
+  "olive-on-bone"
+ ],
+ "types": [
+  "literata"
+ ],
+ "dealt": [
+  "literata",
+  "rethink",
+  "gabarito"
+ ],
+ "moments": [
+  {
+   "id": "picture-develops",
+   "at": "2026-11-29T07:09:56.887Z",
+   "seed": "b0fc0c5b"
+  }
+ ],
+ "photos": [
+  {
+   "trade": "bakery",
+   "draft": true,
+   "lead": "m33603672",
+   "ids": [
+    "m33603672",
+    "m11317510",
+    "m33603558",
+    "m37164269"
+   ],
+   "sections": [
+    "hero",
+    "oven",
+    "oven",
+    "bread",
+    "bread",
+    "dough",
+    "dough",
+    "flour"
+   ],
+   "seed": "qrr2si",
+   "at": "2026-11-29T07:09:57.029Z"
+  }
+ ]
+}
